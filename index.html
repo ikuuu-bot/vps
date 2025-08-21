@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VPS高速海外服务</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background"></div>
+    <div class="container">
+        <header class="glass-effect">
+            <h1>VPS高速海外服务</h1>
+            <p class="subtitle">高速专线 · 稳定可靠 · 灵活计费</p>
+        </header>
+
+        <section class="intro glass-effect">
+            <h2>服务介绍</h2>
+            <p>VPS提供多种灵活的计费方式，满足不同用户的使用习惯。所有流量和包时服务均为高速专线，保障体验。</p>
+        </section>
+
+        <section class="pricing glass-effect">
+            <h2>收费标准</h2>
+            <p class="device-limit">各套餐均限制两台设备登录，支持Windows、Mac、Android、iOS、Linux、HarmonyOS</p>
+            
+            <div class="pricing-tabs">
+                <button class="tab-btn active" onclick="showTab('flow')">按流量计费</button>
+                <button class="tab-btn" onclick="showTab('time')">按时间计费</button>
+            </div>
+            
+            <div id="flow" class="pricing-content active">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>价格（人民币）</th>
+                            <th>流量配额</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>¥200</td>
+                            <td>50 GB</td>
+                        </tr>
+                        <tr>
+                            <td>¥600</td>
+                            <td>180 GB</td>
+                        </tr>
+                        <tr>
+                            <td>¥1200</td>
+                            <td>350 GB</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div id="time" class="pricing-content">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>价格（人民币）</th>
+                            <th>使用时间</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>¥350</td>
+                            <td>1 个月</td>
+                        </tr>
+                        <tr>
+                            <td>¥1000</td>
+                            <td>1 季度</td>
+                        </tr>
+                        <tr>
+                            <td>¥4000</td>
+                            <td>1 年</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="payment glass-effect">
+            <h2>支付方式</h2>
+            <div class="qr-code">
+                <img src="qrcode.png" alt="支付二维码">
+                <p>扫描上方二维码进行支付</p>
+                <p class="payment-notice">支付前请确定是否需要海外服务，一经确认，概不退款。支付后提交订单，我们将审核后发送订阅地址至您的邮箱。</p>
+                <button id="uploadOrderBtn" class="btn">上传订单</button>
+            </div>
+        </section>
+
+        <!-- 订单上传弹窗 -->
+        <div id="orderModal" class="modal">
+            <div class="modal-content glass-effect">
+                <span class="close-modal">&times;</span>
+                <h3>订单提交</h3>
+                <form id="orderForm">
+                    <div class="form-group">
+                        <label for="email">邮箱地址</label>
+                        <input type="email" id="email" name="email" required placeholder="请输入您的邮箱地址">
+                    </div>
+                    <div class="form-group">
+                        <label for="orderImage">订单截图</label>
+                        <input type="file" id="orderImage" name="orderImage" accept="image/*" required>
+                        <div class="upload-preview" id="imagePreview"></div>
+                    </div>
+                    <button type="submit" class="btn submit-btn">确认提交</button>
+                </form>
+            </div>
+        </div>
+
+        <section class="contact glass-effect">
+            <h2>联系我们</h2>
+            <p>如有任何疑问或需要协助，请通过以下方式联系我们：</p>
+            <p><i class="fas fa-envelope"></i> 邮箱：ikuuu@proton.me</p>
+        </section>
+
+        <footer class="glass-effect">
+            <p>&copy; 2023 VPS高速海外服务 版权所有</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
